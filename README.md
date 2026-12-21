@@ -3,7 +3,7 @@
 <p align="left">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-ML-Model-Registry-Versioning/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-ML-Model-Registry-Versioning?style=flat-square" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-ML-Model-Registry-Versioning/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-ML-Model-Registry-Versioning?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -60,87 +60,87 @@ The global MLOps and Model Registry market is estimated at **$2.3B–$4.0B+ in 2
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted by GitHub Stars descending)*
+*(Sorted by GitHub_Stars descending)*
 
-- **[Ollama (`ollama/ollama`)](https://github.com/ollama/ollama)** [![GitHub stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
+- **[Ollama (`ollama/ollama`)](https://github.com/ollama/ollama)** [![GitHub_Stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
   Local LLM packaging (`Modelfile`), tag-based model versioning, and OCI-compatible weight distribution for running open-weight models locally.
 
-- **[Ray (`ray-project/ray`)](https://github.com/ray-project/ray)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
+- **[Ray (`ray-project/ray`)](https://github.com/ray-project/ray)** [![GitHub_Stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
   Unified compute framework for scaling AI/ML workloads with Ray Serve and distributed checkpointing/model artifact management.
 
-- **[Harbor (`goharbor/harbor`)](https://github.com/goharbor/harbor)** [![GitHub stars](https://img.shields.io/github/stars/goharbor/harbor?style=social&color=white)](https://github.com/goharbor/harbor/stargazers)  
+- **[Harbor (`goharbor/harbor`)](https://github.com/goharbor/harbor)** [![GitHub_Stars](https://img.shields.io/github/stars/goharbor/harbor?style=social&color=white)](https://github.com/goharbor/harbor/stargazers)  
   CNCF graduated open-source registry supporting OCI ML model artifacts (`ModelKits` / `ORAS`), tag immutability, Cosign cryptographic signing, and vulnerability scanning.
 
-- **[MLflow (`mlflow/mlflow`)](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+- **[MLflow (`mlflow/mlflow`)](https://github.com/mlflow/mlflow)** [![GitHub_Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Linux Foundation open-source MLOps standard providing centralized model versioning, Champion/Challenger aliases, tags, lineage tracking, and S3/GCS/Azure artifact stores.
 
-- **[DVC (`iterative/dvc`)](https://github.com/iterative/dvc)** [![GitHub stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
+- **[DVC (`iterative/dvc`)](https://github.com/iterative/dvc)** [![GitHub_Stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
   Open-source Git-native version control system for large ML models and datasets storing lightweight pointer files in Git and binary weights in S3, GCS, Azure, or SSH.
 
-- **[Git LFS (`git-lfs/git-lfs`)](https://github.com/git-lfs/git-lfs)** [![GitHub stars](https://img.shields.io/github/stars/git-lfs/git-lfs?style=social&color=white)](https://github.com/git-lfs/git-lfs/stargazers)  
+- **[Git LFS (`git-lfs/git-lfs`)](https://github.com/git-lfs/git-lfs)** [![GitHub_Stars](https://img.shields.io/github/stars/git-lfs/git-lfs?style=social&color=white)](https://github.com/git-lfs/git-lfs/stargazers)  
   Industry-standard open-source Git extension replacing large binary model checkpoints and weights with text pointers inside Git repositories.
 
-- **[Metaflow (`Netflix/metaflow`)](https://github.com/Netflix/metaflow)** [![GitHub stars](https://img.shields.io/github/stars/Netflix/metaflow?style=social&color=white)](https://github.com/Netflix/metaflow/stargazers)  
+- **[Metaflow (`Netflix/metaflow`)](https://github.com/Netflix/metaflow)** [![GitHub_Stars](https://img.shields.io/github/stars/Netflix/metaflow?style=social&color=white)](https://github.com/Netflix/metaflow/stargazers)  
   Netflix's open-source human-centric ML framework automatically snapshotting, versioning, and cataloging every model artifact and execution run in cloud object stores.
 
-- **[BentoML (`bentoml/BentoML`)](https://github.com/bentoml/BentoML)** [![GitHub stars](https://img.shields.io/github/stars/bentoml/BentoML?style=social&color=white)](https://github.com/bentoml/BentoML/stargazers)  
+- **[BentoML (`bentoml/BentoML`)](https://github.com/bentoml/BentoML)** [![GitHub_Stars](https://img.shields.io/github/stars/bentoml/BentoML?style=social&color=white)](https://github.com/bentoml/BentoML/stargazers)  
   Open-source model serving and packaging framework featuring a built-in local/remote model store with semantic versioning and OCI/containerized Bento builds.
 
-- **[Flyte (`flyteorg/flyte`)](https://github.com/flyteorg/flyte)** [![GitHub stars](https://img.shields.io/github/stars/flyteorg/flyte?style=social&color=white)](https://github.com/flyteorg/flyte/stargazers)  
+- **[Flyte (`flyteorg/flyte`)](https://github.com/flyteorg/flyte)** [![GitHub_Stars](https://img.shields.io/github/stars/flyteorg/flyte?style=social&color=white)](https://github.com/flyteorg/flyte/stargazers)  
   Linux Foundation Kubernetes-native workflow orchestration platform offering strongly typed data/model artifact lineage and immutable execution versioning.
 
-- **[Sigstore Cosign (`sigstore/cosign`)](https://github.com/sigstore/cosign)** [![GitHub stars](https://img.shields.io/github/stars/sigstore/cosign?style=social&color=white)](https://github.com/sigstore/cosign/stargazers)  
+- **[Sigstore Cosign (`sigstore/cosign`)](https://github.com/sigstore/cosign)** [![GitHub_Stars](https://img.shields.io/github/stars/sigstore/cosign?style=social&color=white)](https://github.com/sigstore/cosign/stargazers)  
   Cryptographically signing and verifying versioned ML model artifacts and OCI containers to guarantee supply-chain integrity.
 
-- **[KServe (`kserve/kserve`)](https://github.com/kserve/kserve)** [![GitHub stars](https://img.shields.io/github/stars/kserve/kserve?style=social&color=white)](https://github.com/kserve/kserve/stargazers)  
+- **[KServe (`kserve/kserve`)](https://github.com/kserve/kserve)** [![GitHub_Stars](https://img.shields.io/github/stars/kserve/kserve?style=social&color=white)](https://github.com/kserve/kserve/stargazers)  
   Standardized serverless ML inference platform on Kubernetes supporting canary rollouts, model version routing, and integration with Kubeflow Model Registry.
 
-- **[Pachyderm Community Edition (`pachyderm/pachyderm`)](https://github.com/pachyderm/pachyderm)** [![GitHub stars](https://img.shields.io/github/stars/pachyderm/pachyderm?style=social&color=white)](https://github.com/pachyderm/pachyderm/stargazers)  
+- **[Pachyderm Community Edition (`pachyderm/pachyderm`)](https://github.com/pachyderm/pachyderm)** [![GitHub_Stars](https://img.shields.io/github/stars/pachyderm/pachyderm?style=social&color=white)](https://github.com/pachyderm/pachyderm/stargazers)  
   Open-source data-centric ML platform providing immutable, content-addressed versioning with cryptographic provenance linking datasets to trained models.
 
-- **[Aim (`aimhubio/aim`)](https://github.com/aimhubio/aim)** [![GitHub stars](https://img.shields.io/github/stars/aimhubio/aim?style=social&color=white)](https://github.com/aimhubio/aim/stargazers)  
+- **[Aim (`aimhubio/aim`)](https://github.com/aimhubio/aim)** [![GitHub_Stars](https://img.shields.io/github/stars/aimhubio/aim?style=social&color=white)](https://github.com/aimhubio/aim/stargazers)  
   High-performance open-source AI metadata and experiment tracker capable of indexing, querying, and comparing thousands of model checkpoints and metrics.
 
-- **[ZenML (`zenml-io/zenml`)](https://github.com/zenml-io/zenml)** [![GitHub stars](https://img.shields.io/github/stars/zenml-io/zenml?style=social&color=white)](https://github.com/zenml-io/zenml/stargazers)  
+- **[ZenML (`zenml-io/zenml`)](https://github.com/zenml-io/zenml)** [![GitHub_Stars](https://img.shields.io/github/stars/zenml-io/zenml?style=social&color=white)](https://github.com/zenml-io/zenml/stargazers)  
   Extensible open-source MLOps and LLMOps framework featuring a built-in Model Control Plane unifying artifact versioning, lineage graphs, and deployment pipelines.
 
-- **[lakeFS (`treeverse/lakeFS`)](https://github.com/treeverse/lakeFS)** [![GitHub stars](https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white)](https://github.com/treeverse/lakeFS/stargazers)  
+- **[lakeFS (`treeverse/lakeFS`)](https://github.com/treeverse/lakeFS)** [![GitHub_Stars](https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white)](https://github.com/treeverse/lakeFS/stargazers)  
   Open-source Git-like version control layer over object storage (S3, GCS, Azure Blob) enabling zero-copy branching, atomic commits, and rollbacks for massive model weights.
 
-- **[Seldon Core (`SeldonIO/seldon-core`)](https://github.com/SeldonIO/seldon-core)** [![GitHub stars](https://img.shields.io/github/stars/SeldonIO/seldon-core?style=social&color=white)](https://github.com/SeldonIO/seldon-core/stargazers)  
+- **[Seldon Core (`SeldonIO/seldon-core`)](https://github.com/SeldonIO/seldon-core)** [![GitHub_Stars](https://img.shields.io/github/stars/SeldonIO/seldon-core?style=social&color=white)](https://github.com/SeldonIO/seldon-core/stargazers)  
   Open-source Kubernetes ML deployment framework supporting multi-armed bandits, A/B testing, and versioned model serving graphs.
 
-- **[SwanLab (`SwanHubX/SwanLab`)](https://github.com/SwanHubX/SwanLab)** [![GitHub stars](https://img.shields.io/github/stars/SwanHubX/SwanLab?style=social&color=white)](https://github.com/SwanHubX/SwanLab/stargazers)  
+- **[SwanLab (`SwanHubX/SwanLab`)](https://github.com/SwanHubX/SwanLab)** [![GitHub_Stars](https://img.shields.io/github/stars/SwanHubX/SwanLab?style=social&color=white)](https://github.com/SwanHubX/SwanLab/stargazers)  
   Open-source, self-hostable AI experiment tracker and model checkpoint visualizer designed for deep learning and LLM training.
 
-- **[Hugging Face Hub Client (`huggingface/huggingface_hub`)](https://github.com/huggingface/huggingface_hub)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/huggingface_hub?style=social&color=white)](https://github.com/huggingface/huggingface_hub/stargazers)  
+- **[Hugging Face Hub Client (`huggingface/huggingface_hub`)](https://github.com/huggingface/huggingface_hub)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/huggingface_hub?style=social&color=white)](https://github.com/huggingface/huggingface_hub/stargazers)  
   Official Python library for programmatically downloading, uploading, branching, and versioning models and datasets on the Hugging Face Hub.
 
-- **[Safetensors (`huggingface/safetensors`)](https://github.com/huggingface/safetensors)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/safetensors?style=social&color=white)](https://github.com/huggingface/safetensors/stargazers)  
+- **[Safetensors (`huggingface/safetensors`)](https://github.com/huggingface/safetensors)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/safetensors?style=social&color=white)](https://github.com/huggingface/safetensors/stargazers)  
   Fast, zero-copy, memory-safe tensor serialization format replacing insecure Python `pickle` checkpoints.
 
-- **[ORAS (`oras-project/oras`)](https://github.com/oras-project/oras)** [![GitHub stars](https://img.shields.io/github/stars/oras-project/oras?style=social&color=white)](https://github.com/oras-project/oras/stargazers)  
+- **[ORAS (`oras-project/oras`)](https://github.com/oras-project/oras)** [![GitHub_Stars](https://img.shields.io/github/stars/oras-project/oras?style=social&color=white)](https://github.com/oras-project/oras/stargazers)  
   OCI Registry As Storage CLI/library for pushing, pulling, and versioning arbitrary ML model weights (`safetensors`, ONNX, GGUF) in OCI registries.
 
-- **[ModelDB (`VertaAI/modeldb`)](https://github.com/VertaAI/modeldb)** [![GitHub stars](https://img.shields.io/github/stars/VertaAI/modeldb?style=social&color=white)](https://github.com/VertaAI/modeldb/stargazers)  
+- **[ModelDB (`VertaAI/modeldb`)](https://github.com/VertaAI/modeldb)** [![GitHub_Stars](https://img.shields.io/github/stars/VertaAI/modeldb?style=social&color=white)](https://github.com/VertaAI/modeldb/stargazers)  
   Open-source machine learning model versioning, metadata cataloging, and experiment management system engineered for reproducibility and auditability.
 
-- **[KitOps (`kitops-ml/kitops`)](https://github.com/kitops-ml/kitops)** [![GitHub stars](https://img.shields.io/github/stars/kitops-ml/kitops?style=social&color=white)](https://github.com/kitops-ml/kitops/stargazers)  
+- **[KitOps (`kitops-ml/kitops`)](https://github.com/kitops-ml/kitops)** [![GitHub_Stars](https://img.shields.io/github/stars/kitops-ml/kitops?style=social&color=white)](https://github.com/kitops-ml/kitops/stargazers)  
   CNCF sandbox open-source standard packaging ML models, datasets, code, and configs into tamper-proof OCI-compliant `ModelKits` versioned in any container registry.
 
-- **[ClearML Server (`clearml/clearml-server`)](https://github.com/clearml/clearml-server)** [![GitHub stars](https://img.shields.io/github/stars/clearml/clearml-server?style=social&color=white)](https://github.com/clearml/clearml-server/stargazers)  
+- **[ClearML Server (`clearml/clearml-server`)](https://github.com/clearml/clearml-server)** [![GitHub_Stars](https://img.shields.io/github/stars/clearml/clearml-server?style=social&color=white)](https://github.com/clearml/clearml-server/stargazers)  
   Apache-2.0 self-hosted MLOps platform featuring an automated model version repository, experiment manager, pipeline orchestrator, and serving engine.
 
-- **[Weights & Biases Local Server (`wandb/server`)](https://github.com/wandb/server)** [![GitHub stars](https://img.shields.io/github/stars/wandb/server?style=social&color=white)](https://github.com/wandb/server/stargazers)  
+- **[Weights & Biases Local Server (`wandb/server`)](https://github.com/wandb/server)** [![GitHub_Stars](https://img.shields.io/github/stars/wandb/server?style=social&color=white)](https://github.com/wandb/server/stargazers)  
   Self-hostable server distribution enabling organizations to run W&B experiment tracking and model artifact versioning inside private VPCs.
 
-- **[CNCF ModelPack (`modelpack/model-spec`)](https://github.com/modelpack/model-spec)** [![GitHub stars](https://img.shields.io/github/stars/modelpack/model-spec?style=social&color=white)](https://github.com/modelpack/model-spec/stargazers)  
+- **[CNCF ModelPack (`modelpack/model-spec`)](https://github.com/modelpack/model-spec)** [![GitHub_Stars](https://img.shields.io/github/stars/modelpack/model-spec?style=social&color=white)](https://github.com/modelpack/model-spec/stargazers)  
   Open-source OCI artifact specification standardizing AI/ML model packaging, layer deduplication, and secure distribution across container registries.
 
-- **[Kubeflow Model Registry (`kubeflow/model-registry`)](https://github.com/kubeflow/model-registry)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/model-registry?style=social&color=white)](https://github.com/kubeflow/model-registry/stargazers)  
+- **[Kubeflow Model Registry (`kubeflow/model-registry`)](https://github.com/kubeflow/model-registry)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeflow/model-registry?style=social&color=white)](https://github.com/kubeflow/model-registry/stargazers)  
   CNCF-backed cloud-native repository for indexing, versioning, and governing ML and LLM model metadata and artifacts across Kubernetes and KServe clusters.
 
-- **[GTO - Git Tag Operations (`iterative/gto`)](https://github.com/iterative/gto)** [![GitHub stars](https://img.shields.io/github/stars/iterative/gto?style=social&color=white)](https://github.com/iterative/gto/stargazers)  
+- **[GTO - Git Tag Operations (`iterative/gto`)](https://github.com/iterative/gto)** [![GitHub_Stars](https://img.shields.io/github/stars/iterative/gto?style=social&color=white)](https://github.com/iterative/gto/stargazers)  
   Open-source CLI and Python library turning any standard Git repository into a semantic-versioned artifact and model registry using Git tags and stage annotations.
 
 > 💡 **Frameworks for building custom systems**: Combine **MLflow** or **Kubeflow Model Registry** with **DVC + GTO** or **lakeFS** (for Git-native weight & dataset versioning), **KitOps + Harbor + Cosign** (for signed OCI model distribution), and **Safetensors** for a complete, reproducible open-source model registry stack.
